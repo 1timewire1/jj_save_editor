@@ -1,0 +1,19 @@
+/__pycache__/
+/.build-tmp/
+/*.elf
+/*.nacp
+/*.log
+/*.nro
+/SD_jetpackjoyride_nx/
+/.re/
+/jetpackjoyride.log
+assets.nxpack
+assets.nxpack.tmp
+assets.nxidx
+assets.nxidx.tmp
+/.synth*
+
+# Local SD card copy (proprietary game assets/binaries) and build outputs
+# anywhere in the tree, not just at the repo root.
+/sdmc/
+
